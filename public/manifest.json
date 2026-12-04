@@ -7,14 +7,16 @@
   "theme_color": "#2563EB",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%232563EB'/%3E%3Ctext x='96' y='122' font-size='84' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EN%3C/text%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%231D4ED8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='url(%23g)'/%3E%3Crect x='132' y='104' width='248' height='304' rx='36' fill='%23ffffff'/%3E%3Crect x='172' y='162' width='112' height='22' rx='11' fill='%2393C5FD'/%3E%3Crect x='172' y='212' width='168' height='22' rx='11' fill='%23DBEAFE'/%3E%3Ccircle cx='348' cy='356' r='68' fill='%2310B981' stroke='%231D4ED8' stroke-width='16'/%3E%3Cpath d='M320 356l18 18 38-38' fill='none' stroke='%23ffffff' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
       "sizes": "192x192",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
     },
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%232563EB'/%3E%3Ctext x='256' y='326' font-size='224' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EN%3C/text%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%231D4ED8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='url(%23g)'/%3E%3Crect x='132' y='104' width='248' height='304' rx='36' fill='%23ffffff'/%3E%3Crect x='172' y='162' width='112' height='22' rx='11' fill='%2393C5FD'/%3E%3Crect x='172' y='212' width='168' height='22' rx='11' fill='%23DBEAFE'/%3E%3Ccircle cx='348' cy='356' r='68' fill='%2310B981' stroke='%231D4ED8' stroke-width='16'/%3E%3Cpath d='M320 356l18 18 38-38' fill='none' stroke='%23ffffff' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
       "sizes": "512x512",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
